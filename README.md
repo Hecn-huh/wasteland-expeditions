@@ -1,4 +1,3 @@
 # Wasteland Expeditions
-A fictional six-page travel-guide concept inspired by *Fallout: New Vegas* and *Skyrim*.<br>
-Pages: Home, About, Services, Gallery, Contact, Registration.<br>
-Files: six HTML pages, `style.css`, and `images/`.
+A fan-made guide to landscapes from *Fallout: New Vegas* and *Skyrim*.
+Explore imagined routes and game scenery from the Mojave and Skyrim.
