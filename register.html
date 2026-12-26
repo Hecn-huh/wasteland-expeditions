@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Static registration form example for the Wasteland Expeditions fan project.">
+  <title>Join the Route | Wasteland Expeditions</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">WE</span><span>Wasteland <strong>Expeditions</strong></span></a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Expeditions</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a><a class="nav-register" aria-current="page" href="register.html">Join the route</a>
+    </nav>
+  </header>
+  <main class="register-main">
+    <section class="page-banner"><p class="eyebrow">Registration form demo</p><h1>Join the route</h1><p>This static form does not create an account or subscribe anyone.</p></section>
+    <form class="form-card register-card" action="#" method="post">
+      <h2>Create your traveler profile</h2>
+      <p class="form-note">This is a visual example only. Do not enter a real password; no account service is connected.</p>
+      <label for="full-name">Full name<input id="full-name" name="full-name" autocomplete="name" required></label>
+      <label for="register-email">Email address<input id="register-email" name="email" type="email" autocomplete="email" required></label>
+      <label for="password">Password<input id="password" name="password" type="password" minlength="8" autocomplete="new-password" aria-describedby="password-hint" required></label>
+      <span class="field-hint" id="password-hint">Use at least 8 characters.</span>
+      <label class="checkbox-label"><input type="checkbox" name="field-notes"> I understand this form is not connected to a service</label>
+      <button class="button" type="submit">Create profile <span aria-hidden="true">→</span></button>
+      <p class="form-bottom"><a href="contact.html">Sample contact page</a></p>
+    </form>
+  </main>
+  <footer class="site-footer"><a class="footer-brand" href="index.html">WASTELAND EXPEDITIONS</a><p>An unofficial Fallout: New Vegas and Skyrim fan project. No tours or products are offered.</p><p class="footer-small">© 2026 Wasteland Expeditions · Screenshots credited in the Gallery</p></footer>
+</body>
+</html>
